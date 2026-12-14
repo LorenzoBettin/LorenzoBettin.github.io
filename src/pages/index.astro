@@ -3,6 +3,13 @@
 const projects = [
 
   {
+    title: "ORBIS — Governing the Orbital Commons",
+    category: "Space Governance & Strategic Simulation",
+    description: "Combining orbital population dynamics, 250 synthetic space operators, regulatory instruments and EMA Workbench to explore sustainable European space governance.",
+    tags: ["Python", "Mesa", "EMA Workbench", "Simulation"],
+  },
+
+  {
     title: "European Rearmament",
     category: "Defence Policy & Geospatial Data Science",
     description: "Analysing EU military spending, geographical proximity to Russia, and major-arms import origins (2014–2025).",
@@ -108,7 +115,15 @@ const projects = [
                 <div class="tags">
                   {project.tags.map((tag) => <span>{tag}</span>)}
                 </div>
-
+              
+              {project.title === "ORBIS — Governing the Orbital Commons" && (
+                <a
+                  href="/projects/orbis/"
+                  class="project-link"
+                >
+                  View full project →
+                </a>
+              )}
                
               {(project.title === "Solar Equity" ||
                 project.title === "IJssel Flood-Risk Management") && (
